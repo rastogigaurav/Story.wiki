@@ -1,7 +1,10 @@
 ### ## # Welcome to the Inkitt-Story wiki!
 
-This is a sample project created to demonstrate implementation of Web Service and various components of React Native. 
+This is a sample project created to demonstrate a simple story reading application developed using React Native. 
 
-I created this project by making use of React Native (tool used to created cross platform apps viz ios & android).Javascript has been used as the programming language . 
+Creating React Native App is the easiest way to start building a new React Native application. It allows you to start a project without installing or configuring any tools to build native code - no Xcode or Android Studio installation required
+
+Currently the application is calling a web service to fetch data ( related to a story:chapter) from server and utilizing the received response onto client(mobile). 
+
 
 
