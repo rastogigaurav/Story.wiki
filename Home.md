@@ -1,4 +1,4 @@
-### ## # Welcome to the Inkitt-Story wiki!
+### ## # Welcome to the Story wiki!
 
 This is a sample project created to demonstrate a simple story reading application developed using React Native. 
 
